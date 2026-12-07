@@ -29,11 +29,11 @@ else
   ffmpeg -y -v error -i "$IN" -loop 1 -i "$TPL" -f lavfi -i anullsrc=r=48000:cl=stereo -filter_complex "$VF" \
     -map "[out]" -map 2:a -shortest -c:a aac -c:v libx264 -preset veryfast -crf 20 -movflags +faststart "$OUT"
 fi
-# Capa: 2 frames da imagem no início (o Instagram usa o 1º frame como capa padrão)
+# Capa: imagem por 1 segundo no FINAL do vídeo (tela final)
 if [ -f "$CAPA" ]; then
-  ffmpeg -y -v error -i "$OUT" -loop 1 -framerate 30 -t 0.0667 -i "$CAPA" -f lavfi -t 0.0667 -i anullsrc=r=48000:cl=stereo -filter_complex \
+  ffmpeg -y -v error -i "$OUT" -loop 1 -framerate 30 -t 1 -i "$CAPA" -f lavfi -t 1 -i anullsrc=r=48000:cl=stereo -filter_complex \
     "[1:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,fps=30,format=yuv420p[c];\
-     [0:a]aresample=48000,aformat=channel_layouts=stereo[a0];[c][2:a][0:v][a0]concat=n=2:v=1:a=1[v][a]" \
+     [0:a]aresample=48000,aformat=channel_layouts=stereo[a0];[0:v][a0][c][2:a]concat=n=2:v=1:a=1[v][a]" \
     -map "[v]" -map "[a]" -c:v libx264 -preset veryfast -crf 20 -c:a aac -b:a 160k -movflags +faststart "$FINAL"
   rm -f "$OUT"
 else
