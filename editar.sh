@@ -5,7 +5,8 @@
 set -euo pipefail
 IN="$1"; OUT="$2"; TPL="${3:-$(dirname "$0")/template.png}"; CAPA="${CAPA:-$(dirname "$0")/capa.png}"
 FINAL="$OUT"; OUT="${OUT%.mp4}_semcapa.mp4"
-FX=540; FW=1080; FH=1178   # moldura do template KIKINHO SURTADO
+FX=540; FW=1080; FH=1178
+FONTE="$(dirname "$0")/fonte.ttf"; ARROBA="${ARROBA:-@kikinhosurtado}"   # moldura do template KIKINHO SURTADO
 DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$IN")
 END=$(python3 -c "print(max(0.2, $DUR - 0.1))")
 CROP=$(python3 "$(dirname "$0")/detectar_area.py" "$IN"); [ -n "$CROP" ] && CROP="${CROP},"; echo "area: ${CROP:-video inteiro}"
@@ -15,7 +16,9 @@ VF="[0:v]trim=start=0.1:end=${END},setpts=(PTS-STARTPTS)/1.1,${CROP}hflip,\
 eq=contrast=1.06:saturation=1.15:brightness=0.01,\
 scale=w=${FW}*1.03:h=${FH}*1.03:force_original_aspect_ratio=increase,\
 crop=${FW}:${FH},setsar=1,fps=30[v];\
-[1:v]scale=1080:1920,setsar=1[bg];[bg][v]overlay=0:${FX}:shortest=1,format=yuv420p[out]"
+[1:v]scale=1080:1920,setsar=1[bg];[bg][v]overlay=0:${FX}:shortest=1,\
+drawtext=fontfile=${FONTE}:text=${ARROBA}:fontsize=40:fontcolor=white@0.85:\
+shadowcolor=black@0.45:shadowx=2:shadowy=2:x=(w-text_w)/2:y=${FX}+${FH}-text_h-36,format=yuv420p[out]"
 
 if [ -n "$HAS_AUDIO" ]; then
   ffmpeg -y -v error -i "$IN" -loop 1 -i "$TPL" -filter_complex \
