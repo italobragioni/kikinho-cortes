@@ -17,6 +17,7 @@ if c: w,h,x,y=c.split('=')[1].split(':');print(x,y,w,h)
 else: import subprocess;o=subprocess.run(['ffprobe','-v','error','-select_streams','v:0','-show_entries','stream=width,height','-of','csv=p=0','$IN'],capture_output=True,text=True).stdout.strip().split(',');print(0,0,o[0],o[1])")
 MARCA=$(python3 -I "$(dirname "$0")/achar_marca.py" "$IN" $CX $CY $CW $CH || true)
 DELOGO=""; TXT="x=(w-text_w)/2:y=${FX}+${FH}-text_h-36"; FS=40
+if [ "$MARCA" = "MOVEL" ]; then echo "PULAR: marca da Florzinha se mexe no video"; exit 3; fi
 if [ -n "$MARCA" ]; then
   read MX MY MW MH MS <<< "$MARCA"; echo "marca florzinha em $MX,$MY (score $MS) -> trocando pelo @"
   eval "$(python3 -I "$(dirname "$0")/posicao_marca.py" $CW $CH $MX $MY $MW $MH $FW $FH $FX)"

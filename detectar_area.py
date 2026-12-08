@@ -17,7 +17,7 @@ cols = np.where(std.mean(axis=0) > 8)[0]
 if len(rows) == 0 or len(cols) == 0:
     sys.exit(0)
 y0, y1 = rows.min() + 2, rows.max() - 2          # margem p/ não pegar borda do template
-x0, x1 = cols.min(), cols.max()
+x0, x1 = 0, w - 1                                 # template antigo só ocupa em cima e embaixo
 cw, ch = (x1 - x0 + 1) // 2 * 2, (y1 - y0 + 1) // 2 * 2
 if cw * ch > 0.92 * w * h:                        # já é praticamente o vídeo inteiro
     sys.exit(0)
