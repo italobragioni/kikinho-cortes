@@ -9,11 +9,11 @@ import numpy as np, cv2
 
 src = sys.argv[1]; X, Y, W, H = map(int, sys.argv[2:6])
 pasta = os.path.join(os.path.dirname(os.path.abspath(__file__)), "marcas")
-LIMIAR = 0.30
+LIMIAR = 0.22
 dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src],
                            capture_output=True, text=True).stdout)
 frames = []
-for t in np.linspace(0.5, max(0.6, dur - 0.5), 6):
+for t in np.linspace(0.5, max(0.6, dur - 0.5), 10):
     raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{t:.2f}", "-i", src, "-frames:v", "1",
                           "-vf", f"crop={W}:{H}:{X}:{Y}", "-f", "rawvideo", "-pix_fmt", "gray", "-"],
                          capture_output=True).stdout
@@ -39,7 +39,7 @@ for arq in sorted(glob.glob(os.path.join(pasta, "*.png"))):
             if abs(g[0][1] - h[1]) <= 25 and abs(g[0][2] - h[2]) <= 25: g.append(h); break
         else: grupos.append([h])
     g = max(grupos, key=len)
-    if len(g) >= 2 and len(g) >= len(hits) - 1:
+    if len(g) >= 2 and len(g) >= 0.5 * len(hits) and g[0][0] > 0.35:
         mx, x, y = g[0]
         achadas.append((nome, x, y, tpl.shape[1], tpl.shape[0], round(mx, 2)))
     elif sum(1 for h in hits if h[0] > 0.55) >= 2:              # acertos fortes em lugares diferentes

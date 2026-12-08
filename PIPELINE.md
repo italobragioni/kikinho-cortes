@@ -5,8 +5,8 @@ em dois blocos de 10 com 3 minutos entre cada um (America/Sao_Paulo, -03:00):
 - 12:00, 12:03, 12:06, 12:09, 12:12, 12:15, 12:18, 12:21, 12:24, 12:27
 - 18:00, 18:03, 18:06, 18:09, 18:12, 18:15, 18:18, 18:21, 18:24, 18:27
 
-Vídeos de 4 perfis do Italo (todos dele, confirmado em 08/12): @florzinhasurtada365, @batmanbeudinn,
-@pinoquionatv e @risadinhatv_. Misture os perfis ao longo do dia. O vidIQ avisa "too_close" (pacing) nesses horários:
+Vídeos de 6 perfis do Italo (todos dele, confirmado em 08/12): @florzinhasurtada365, @batmanbeudinn,
+@pinoquionatv, @risadinhatv_, @pairulitozueiro e @sigaogarfield. Misture os perfis ao longo do dia. O vidIQ avisa "too_close" (pacing) nesses horários:
 Italo pediu esse ritmo em 08/12 sabendo do risco, então mantenha os horários e publique assim mesmo.
 
 Legenda padrão (exata):
@@ -21,7 +21,8 @@ Legenda padrão (exata):
 
 1. `add_repo` italobragioni/kikinho-cortes (access push), clone `--depth 1` em `/home/claude/kikinho-cortes`.
 2. Leia `fila.json`. Se já existir a chave `agendados_AAAA_MM_DD` do dia de hoje, pare (o dia já está agendado).
-3. Pegue a próxima lista de Reels: primeiro `a_importar`; se tiver menos de 24, busque mais dos perfis pelo Apify
+3. Pegue a próxima lista de Reels: PRIMEIRO `prioridade_mais_vistos` (na ordem, são os mais vistos de @pairulitozueiro e
+   @sigaogarfield, intercalados; Italo pediu em 08/12 que saiam antes), depois `a_importar`; se tiver menos de 24, busque mais dos perfis pelo Apify
    (`POST https://api.apify.com/v2/acts/lance_api~instagram-reels-downloader-api/run-sync-get-dataset-items?timeout=380`
    com `{"profiles":<fila.json perfis_origem>,"profileContentType":"reels","profileResultsLimit":20}`).
    Use só itens cujo `author.username` está em `perfis_origem` (a resposta traz posts de outras contas, ignore)
@@ -45,7 +46,7 @@ Legenda padrão (exata):
 8. Para cada um: `vidiq_video_upload` com `https://raw.githubusercontent.com/italobragioni/kikinho-cortes/<sha>/videos/<arquivo>`
    → `vidiq_social_post_draft_create` (media = uploadId, text = legenda padrão, destino INSTAGRAM com publishAt
    `AAAA-MM-DDTHH:MM:00-03:00` (um horário da lista acima por vídeo)) → `vidiq_social_post_publish` com postId e revision. Sem legendas pagas.
-9. Grave `agendados_AAAA_MM_DD` em `fila.json`, tire os usados de `a_importar`, commit e push.
+9. Grave `agendados_AAAA_MM_DD` em `fila.json`, tire os usados de `prioridade_mais_vistos` e `a_importar`, commit e push.
 10. Mande ao Italo (SendUserMessage) um resumo curto: quantos agendados, horários, quantos pulados e por quê.
 
 Regras: gastar o mínimo (nada de legendas/edições pagas do vidIQ);
