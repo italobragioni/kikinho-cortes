@@ -36,7 +36,7 @@ Legenda padrão (exata):
 7. Precisa de 20 aprovados. Commit `videos/` + `fila.json` e `git -c push.negotiate=true push origin main`.
 8. Para cada um: `vidiq_video_upload` com `https://raw.githubusercontent.com/italobragioni/kikinho-cortes/<sha>/videos/<arquivo>`
    → `vidiq_social_post_draft_create` (media = uploadId, text = legenda padrão, destino INSTAGRAM com publishAt
-   `AAAA-MM-DDTHH:00:00-03:00`) → `vidiq_social_post_publish` com postId e revision. Sem legendas pagas.
+   `AAAA-MM-DDTHH:MM:00-03:00` (um horário da lista acima por vídeo)) → `vidiq_social_post_publish` com postId e revision. Sem legendas pagas.
 9. Grave `agendados_AAAA_MM_DD` em `fila.json`, tire os usados de `a_importar`, commit e push.
 10. Mande ao Italo (SendUserMessage) um resumo curto: quantos agendados, horários, quantos pulados e por quê.
 
