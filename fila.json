@@ -14,17 +14,9 @@
   "pulados_marca_de_terceiro": [],
   "editados_prontos": [],
   "a_importar": [
-    "DgktDyUMfrV",
-    "Dgp4BZ2stts",
-    "Dgp4OOmsvhm",
-    "Dgp9ol1s4OV",
     "DgqCHzhsLiV",
-    "DgqCL8iM95B",
     "Dgqk_6PoAEb",
-    "DgqlCbYIT-K",
-    "DgqpNqxI9W5",
     "DgqpSOrIy1c",
-    "DgqpUrPIKRV",
     "DgqpYblI_e2"
   ],
   "agendados_2026_12_08": [
@@ -42,5 +34,15 @@
     "DgqpKg7oXIP"
   ],
   "fonte_download": "Apify lance_api~instagram-reels-downloader-api -> link direto -> vidiq_video_upload(url)",
-  "nota": "Italo confirmou em 07/12 que todos os perfis cujo @ aparece nos vídeos são dele; vídeos com outros @ podem ser usados."
+  "nota": "Italo confirmou em 07/12 que todos os perfis cujo @ aparece nos vídeos são dele; vídeos com outros @ podem ser usados.",
+  "agendados_2026_12_08_extra_16h": [
+    "Dgp4OOmsvhm",
+    "Dgp4BZ2stts",
+    "DgktDyUMfrV",
+    "Dgp9ol1s4OV",
+    "DgqCL8iM95B",
+    "DgqlCbYIT-K",
+    "DgqpNqxI9W5",
+    "DgqpUrPIKRV"
+  ]
 }
