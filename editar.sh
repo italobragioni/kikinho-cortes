@@ -10,18 +10,24 @@ FONTE="$(dirname "$0")/fonte.ttf"; ARROBA="${ARROBA:-@kikinhosurtado}"   # moldu
 DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$IN")
 END=$(python3 -c "print(max(0.2, $DUR - 0.1))")
 CROP=$(python3 "$(dirname "$0")/detectar_area.py" "$IN"); [ -n "$CROP" ] && CROP="${CROP},"; echo "area: ${CROP:-video inteiro}"
-# Marca d'água da Florzinha (página do Italo): borra e põe o @ da Kikinho no mesmo lugar
+# Marcas d'água dos perfis do Italo (pasta marcas/): borra todas e põe o @ da Kikinho no lugar da principal
 read CX CY CW CH < <(python3 -c "
 import sys;c='${CROP%,}'
 if c: w,h,x,y=c.split('=')[1].split(':');print(x,y,w,h)
 else: import subprocess;o=subprocess.run(['ffprobe','-v','error','-select_streams','v:0','-show_entries','stream=width,height','-of','csv=p=0','$IN'],capture_output=True,text=True).stdout.strip().split(',');print(0,0,o[0],o[1])")
-MARCA=$(python3 -I "$(dirname "$0")/achar_marca.py" "$IN" $CX $CY $CW $CH || true)
+MARCAS=$(python3 -I "$(dirname "$0")/achar_marca.py" "$IN" $CX $CY $CW $CH || true)
 DELOGO=""; TXT="x=(w-text_w)/2:y=${FX}+${FH}-text_h-36"; FS=40
-if [ "$MARCA" = "MOVEL" ]; then echo "PULAR: marca da Florzinha se mexe no video"; exit 3; fi
-if [ -n "$MARCA" ]; then
-  read MX MY MW MH MS <<< "$MARCA"; echo "marca florzinha em $MX,$MY (score $MS) -> trocando pelo @"
+if [ "${MARCAS%% *}" = "MOVEL" ]; then echo "PULAR: marca ${MARCAS#MOVEL } se mexe no video"; exit 3; fi
+# Tira todas as marcas achadas (todas de perfis do Italo); o @kikinhosurtado vai no lugar da primeira
+PRIMEIRA=1; TODOS_DELOGO=""
+while read -r MN MX MY MW MH MS; do
+  [ -z "$MN" ] && continue
+  echo "marca $MN em $MX,$MY (score $MS) -> removendo"
   eval "$(python3 -I "$(dirname "$0")/posicao_marca.py" $CW $CH $MX $MY $MW $MH $FW $FH $FX)"
-fi
+  TODOS_DELOGO="${TODOS_DELOGO}${DELOGO}"
+  if [ $PRIMEIRA = 1 ]; then PRIMEIRA=0; TXT1="$TXT"; FS1="$FS"; fi
+done <<< "$MARCAS"
+DELOGO="$TODOS_DELOGO"; [ $PRIMEIRA = 0 ] && { TXT="$TXT1"; FS="$FS1"; }
 HAS_AUDIO=$(ffprobe -v error -select_streams a -show_entries stream=index -of csv=p=0 "$IN" | head -1)
 
 VF="[0:v]trim=start=0.1:end=${END},setpts=(PTS-STARTPTS)/1.1,${CROP}${DELOGO}hflip,\

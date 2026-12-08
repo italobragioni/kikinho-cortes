@@ -34,7 +34,7 @@
     "DgqpKg7oXIP"
   ],
   "fonte_download": "Apify lance_api~instagram-reels-downloader-api -> link direto -> vidiq_video_upload(url)",
-  "nota": "Italo confirmou em 07/12 que todos os perfis cujo @ aparece nos vídeos são dele; vídeos com outros @ podem ser usados.",
+  "nota": "Italo confirmou em 07/12 e 08/12 que todos os perfis de origem e todos os @ que aparecem nos vídeos são dele; as marcas da pasta marcas/ são removidas e trocadas pelo @kikinhosurtado.",
   "agendados_2026_12_08_extra_16h": [
     "Dgp4OOmsvhm",
     "Dgp4BZ2stts",
@@ -44,5 +44,11 @@
     "DgqlCbYIT-K",
     "DgqpNqxI9W5",
     "DgqpUrPIKRV"
+  ],
+  "perfis_origem": [
+    "florzinhasurtada365",
+    "batmanbeudinn",
+    "pinoquionatv",
+    "risadinhatv_"
   ]
 }
