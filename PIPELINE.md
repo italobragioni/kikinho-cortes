@@ -1,7 +1,12 @@
 # Rotina diária @kikinhosurtado
 
-Agenda 12 Reels por dia na @kikinhosurtado (Instagram, vidIQ platformAccountId `41102812442643025`),
-às 10h, 11h, ..., 21h (America/Sao_Paulo, -03:00), com vídeos da página do Italo @florzinhasurtada365.
+Agenda 20 Reels por dia na @kikinhosurtado (Instagram, vidIQ platformAccountId `41102812442643025`),
+em dois blocos de 10 com 3 minutos entre cada um (America/Sao_Paulo, -03:00):
+- 12:00, 12:03, 12:06, 12:09, 12:12, 12:15, 12:18, 12:21, 12:24, 12:27
+- 18:00, 18:03, 18:06, 18:09, 18:12, 18:15, 18:18, 18:21, 18:24, 18:27
+
+Vídeos da página do Italo @florzinhasurtada365. O vidIQ avisa "too_close" (pacing) nesses horários:
+Italo pediu esse ritmo em 08/12 sabendo do risco, então mantenha os horários e publique assim mesmo.
 
 Legenda padrão (exata):
 
@@ -15,12 +20,12 @@ Legenda padrão (exata):
 
 1. `add_repo` italobragioni/kikinho-cortes (access push), clone `--depth 1` em `/home/claude/kikinho-cortes`.
 2. Leia `fila.json`. Se já existir a chave `agendados_AAAA_MM_DD` do dia de hoje, pare (o dia já está agendado).
-3. Pegue a próxima lista de Reels: primeiro `a_importar`; se tiver menos de 15, busque mais do perfil pelo Apify
+3. Pegue a próxima lista de Reels: primeiro `a_importar`; se tiver menos de 24, busque mais do perfil pelo Apify
    (`POST https://api.apify.com/v2/acts/lance_api~instagram-reels-downloader-api/run-sync-get-dataset-items?timeout=380`
-   com `{"profiles":["florzinhasurtada365"],"profileContentType":"reels","profileResultsLimit":40}`) e acrescente
+   com `{"profiles":["florzinhasurtada365"],"profileContentType":"reels","profileResultsLimit":60}`) e acrescente
    os shortcodes que não estão em `ja_postados`, `pulados_marca_de_terceiro` nem em nenhum `agendados_*`.
 4. Links diretos: o mesmo actor com `{"urls":[".../reel/<shortcode>/", ...]}` → `media.videoUrl` (fbcdn).
-   Peça ~16 para sobrar margem; os que falharem ficam em `a_importar` para o dia seguinte.
+   Peça ~24 para sobrar margem; os que falharem ficam em `a_importar` para o dia seguinte.
 5. Para cada link: `vidiq_video_upload` com `url` = videoUrl (não conta no limite de 10 do Instagram) →
    baixe o `videoUrl` do GCS com curl (o sandbox não alcança fbcdn).
 6. Edite tudo de uma vez: `./editar.sh entrada.mp4 videos/kikinho_<shortcode>.mp4`.
@@ -28,7 +33,7 @@ Legenda padrão (exata):
    - Vídeos com outros @ (ex.: @dona.ana075, @comedia24hz, Kwai) PODEM ser usados: Italo confirmou que todos os
      perfis são dele. Só o @florzinhasurtada365 é trocado automaticamente; os outros @ ficam como estão.
    - Confira 1 frame editado: só o vídeo dentro do template, @kikinhosurtado visível.
-7. Precisa de 12 aprovados. Commit `videos/` + `fila.json` e `git -c push.negotiate=true push origin main`.
+7. Precisa de 20 aprovados. Commit `videos/` + `fila.json` e `git -c push.negotiate=true push origin main`.
 8. Para cada um: `vidiq_video_upload` com `https://raw.githubusercontent.com/italobragioni/kikinho-cortes/<sha>/videos/<arquivo>`
    → `vidiq_social_post_draft_create` (media = uploadId, text = legenda padrão, destino INSTAGRAM com publishAt
    `AAAA-MM-DDTHH:00:00-03:00`) → `vidiq_social_post_publish` com postId e revision. Sem legendas pagas.
@@ -36,4 +41,4 @@ Legenda padrão (exata):
 10. Mande ao Italo (SendUserMessage) um resumo curto: quantos agendados, horários, quantos pulados e por quê.
 
 Regras: gastar o mínimo (nada de legendas/edições pagas do vidIQ);
-se não houver 12 vídeos limpos, agende os que tiver a partir das 10h e avise.
+se não houver 20 vídeos limpos, preencha primeiro o bloco das 12h e depois o das 18h, na ordem dos horários, e avise.
