@@ -11,13 +11,12 @@
     "DgfpXf6sVdb",
     "DgfpgovMUQa"
   ],
-  "pulados_marca_de_terceiro": [
-    "DgktDyUMfrV",
-    "Dgp4BZ2stts",
-    "Dgp4OOmsvhm"
-  ],
+  "pulados_marca_de_terceiro": [],
   "editados_prontos": [],
   "a_importar": [
+    "DgktDyUMfrV",
+    "Dgp4BZ2stts",
+    "Dgp4OOmsvhm",
     "Dgp9ol1s4OV",
     "DgqCHzhsLiV",
     "DgqCL8iM95B",
@@ -42,5 +41,6 @@
     "DgqlGEmIojg",
     "DgqpKg7oXIP"
   ],
-  "fonte_download": "Apify lance_api~instagram-reels-downloader-api -> link direto -> vidiq_video_upload(url)"
+  "fonte_download": "Apify lance_api~instagram-reels-downloader-api -> link direto -> vidiq_video_upload(url)",
+  "nota": "Italo confirmou em 07/12 que todos os perfis cujo @ aparece nos vídeos são dele; vídeos com outros @ podem ser usados."
 }

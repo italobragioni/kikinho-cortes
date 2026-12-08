@@ -25,8 +25,8 @@ Legenda padrão (exata):
    baixe o `videoUrl` do GCS com curl (o sandbox não alcança fbcdn).
 6. Edite tudo de uma vez: `./editar.sh entrada.mp4 videos/kikinho_<shortcode>.mp4`.
    - Saída 3 (`PULAR`) = marca se mexe → mova para `pulados_marca_de_terceiro`.
-   - Olhe 1 frame do ORIGINAL de cada um (contact sheet): se tiver @ de OUTRO criador (não florzinhasurtada365,
-     ex.: Kwai, @dona.ana075), não use → `pulados_marca_de_terceiro`.
+   - Vídeos com outros @ (ex.: @dona.ana075, @comedia24hz, Kwai) PODEM ser usados: Italo confirmou que todos os
+     perfis são dele. Só o @florzinhasurtada365 é trocado automaticamente; os outros @ ficam como estão.
    - Confira 1 frame editado: só o vídeo dentro do template, @kikinhosurtado visível.
 7. Precisa de 12 aprovados. Commit `videos/` + `fila.json` e `git -c push.negotiate=true push origin main`.
 8. Para cada um: `vidiq_video_upload` com `https://raw.githubusercontent.com/italobragioni/kikinho-cortes/<sha>/videos/<arquivo>`
@@ -35,5 +35,5 @@ Legenda padrão (exata):
 9. Grave `agendados_AAAA_MM_DD` em `fila.json`, tire os usados de `a_importar`, commit e push.
 10. Mande ao Italo (SendUserMessage) um resumo curto: quantos agendados, horários, quantos pulados e por quê.
 
-Regras: gastar o mínimo (nada de legendas/edições pagas do vidIQ); nunca cobrir @ de outros criadores;
+Regras: gastar o mínimo (nada de legendas/edições pagas do vidIQ);
 se não houver 12 vídeos limpos, agende os que tiver a partir das 10h e avise.
