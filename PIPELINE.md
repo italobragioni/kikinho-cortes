@@ -5,8 +5,8 @@ em dois blocos de 10 com 3 minutos entre cada um (America/Sao_Paulo, -03:00):
 - 12:00, 12:03, 12:06, 12:09, 12:12, 12:15, 12:18, 12:21, 12:24, 12:27
 - 18:00, 18:03, 18:06, 18:09, 18:12, 18:15, 18:18, 18:21, 18:24, 18:27
 
-Vídeos de 6 perfis do Italo (todos dele, confirmado em 08/12): @florzinhasurtada365, @batmanbeudinn,
-@pinoquionatv, @risadinhatv_, @pairulitozueiro e @sigaogarfield. Misture os perfis ao longo do dia. O vidIQ avisa "too_close" (pacing) nesses horários:
+Vídeos de 6 perfis do Italo (todos dele): @florzinhasurtada365, @batmanbeudinn, @pinoquionatv, @risadinhatv_,
+@pairulitozueiro e @sigaogarfield. O vidIQ avisa "too_close" (pacing) nesses horários:
 Italo pediu esse ritmo em 08/12 sabendo do risco, então mantenha os horários e publique assim mesmo.
 
 Legenda padrão (exata):
@@ -21,8 +21,8 @@ Legenda padrão (exata):
 
 1. `add_repo` italobragioni/kikinho-cortes (access push), clone `--depth 1` em `/home/claude/kikinho-cortes`.
 2. Leia `fila.json`. Se já existir a chave `agendados_AAAA_MM_DD` do dia de hoje, pare (o dia já está agendado).
-3. Pegue a próxima lista de Reels: PRIMEIRO `prioridade_mais_vistos` (na ordem, são os mais vistos de @pairulitozueiro e
-   @sigaogarfield, intercalados; Italo pediu em 08/12 que saiam antes), depois `a_importar`; se tiver menos de 24, busque mais dos perfis pelo Apify
+3. Pegue a próxima lista de Reels: PRIMEIRO `prioridade_mais_vistos`, na ordem exata (ranking GLOBAL de views de todos os
+   tempos dos 6 perfis, pedido do Italo em 09/12; o perfil de cada um está em `prioridade_perfil`); depois `a_importar`; se tiver menos de 24, busque mais dos perfis pelo Apify
    (`POST https://api.apify.com/v2/acts/lance_api~instagram-reels-downloader-api/run-sync-get-dataset-items?timeout=380`
    com `{"profiles":<fila.json perfis_origem>,"profileContentType":"reels","profileResultsLimit":20}`).
    Use só itens cujo `author.username` está em `perfis_origem` (a resposta traz posts de outras contas, ignore)
