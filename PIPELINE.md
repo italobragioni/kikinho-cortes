@@ -21,7 +21,9 @@ Legenda padrão (exata):
 
 1. `add_repo` italobragioni/kikinho-cortes (access push), clone `--depth 1` em `/home/claude/kikinho-cortes`.
 2. Leia `fila.json`. Se já existir a chave `agendados_AAAA_MM_DD` do dia de hoje, pare (o dia já está agendado).
-3. Pegue a próxima lista de Reels: PRIMEIRO `prioridade_mais_vistos`, na ordem exata (ranking GLOBAL de views de todos os
+3. Se `editados_prontos` tiver vídeos, use-os ANTES de tudo, na ordem: os arquivos `videos/kikinho_<shortcode>.mp4` já estão
+   editados (pule os passos 4-6 para eles) e tire-os de `editados_prontos` ao agendar. Para completar os 20, pegue
+   `prioridade_mais_vistos`, na ordem exata (ranking GLOBAL de views de todos os
    tempos dos 6 perfis, pedido do Italo em 09/12; o perfil de cada um está em `prioridade_perfil`); depois `a_importar`; se tiver menos de 24, busque mais dos perfis pelo Apify
    (`POST https://api.apify.com/v2/acts/lance_api~instagram-reels-downloader-api/run-sync-get-dataset-items?timeout=380`
    com `{"profiles":<fila.json perfis_origem>,"profileContentType":"reels","profileResultsLimit":20}`).
