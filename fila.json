@@ -1719,5 +1719,6 @@
     "DgiFFbuhyro",
     "Dfh1ybvE4FB"
   ],
-  "nota_2026_12_11": "11/12: 20 agendados da prioridade_mais_vistos (12:00-12:27 e 18:00-18:27). DgRFKS0skWK, DgiEgp5JgjN, DgiNm5vhAkN: Apify nao devolveu link, continuam na fila. Df75wY5DvI2, DgQVf7FtPhC e DfbN2LGiSNM ja editados em videos/ (proximos da fila)."
+  "nota_2026_12_11": "11/12: 20 agendados da prioridade_mais_vistos (12:00-12:27 e 18:00-18:27). DgRFKS0skWK, DgiEgp5JgjN, DgiNm5vhAkN: Apify nao devolveu link, continuam na fila. Df75wY5DvI2, DgQVf7FtPhC e DfbN2LGiSNM ja editados em videos/ (proximos da fila).",
+  "nota_2026_12_12": "12/12: NADA agendado - a conexao do Instagram @kikinhosurtado no vidIQ esta inativa (accountUnavailable, precisa reconectar). 21 videos da prioridade_mais_vistos ja editados em videos/ (commit 24e97b6), prontos para agendar: DgRFKS0skWK, DgiEgp5JgjN, DgiNm5vhAkN, Df75wY5DvI2, DgQVf7FtPhC, DfbN2LGiSNM, Df-r_tyHLpi, DgOVJvkKR43, DfoJfIdFOjw, DgfjXoEJTQ5, DfajvrAgeg4, DgfoTUwJ5dG, DfyPTEUiB3V, DfbN2PODCIw, Dfz32-4iJVp, Dfz1imXnATw, Df-sShjgjlp, DgT0XtehR7B, DgIglxPFQOy, DgIgleWgfl_, DgYExwthtGf. Na proxima execucao, use direto os arquivos videos/kikinho_<shortcode>.mp4 (pule passos 3-6). Dica: vidiq_video_upload aceita o link do reel do Instagram e trouxe os 3 que o Apify nao devolvia."
 }
