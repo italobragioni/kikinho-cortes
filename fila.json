@@ -13,26 +13,6 @@
   ],
   "pulados_marca_de_terceiro": [],
   "editados_prontos": [
-    "DgRFKS0skWK",
-    "DgiEgp5JgjN",
-    "DgiNm5vhAkN",
-    "Df75wY5DvI2",
-    "DgQVf7FtPhC",
-    "DfbN2LGiSNM",
-    "Df-r_tyHLpi",
-    "DgOVJvkKR43",
-    "DfoJfIdFOjw",
-    "DgfjXoEJTQ5",
-    "DfajvrAgeg4",
-    "DgfoTUwJ5dG",
-    "DfyPTEUiB3V",
-    "DfbN2PODCIw",
-    "Dfz32-4iJVp",
-    "Dfz1imXnATw",
-    "Df-sShjgjlp",
-    "DgT0XtehR7B",
-    "DgIglxPFQOy",
-    "DgIgleWgfl_",
     "DgYExwthtGf",
     "DgsknpXs01P",
     "DgYGzW3PrP3",
@@ -80,26 +60,6 @@
     "sigaogarfield"
   ],
   "prioridade_mais_vistos": [
-    "DgRFKS0skWK",
-    "DgiEgp5JgjN",
-    "DgiNm5vhAkN",
-    "Df75wY5DvI2",
-    "DgQVf7FtPhC",
-    "DfbN2LGiSNM",
-    "Df-r_tyHLpi",
-    "DgOVJvkKR43",
-    "DfoJfIdFOjw",
-    "DgfjXoEJTQ5",
-    "DfajvrAgeg4",
-    "DgfoTUwJ5dG",
-    "DfyPTEUiB3V",
-    "DfbN2PODCIw",
-    "Dfz32-4iJVp",
-    "Dfz1imXnATw",
-    "Df-sShjgjlp",
-    "DgT0XtehR7B",
-    "DgIglxPFQOy",
-    "DgIgleWgfl_",
     "DgYExwthtGf",
     "DgIgsAKCkur",
     "DgIg0ZqDJKj",
@@ -1741,5 +1701,108 @@
     "Dfh1ybvE4FB"
   ],
   "nota_2026_12_11": "11/12: 20 agendados da prioridade_mais_vistos (12:00-12:27 e 18:00-18:27). DgRFKS0skWK, DgiEgp5JgjN, DgiNm5vhAkN: Apify nao devolveu link, continuam na fila. Df75wY5DvI2, DgQVf7FtPhC e DfbN2LGiSNM ja editados em videos/ (proximos da fila).",
-  "nota_2026_12_12": "12/12: @kikinhosurtado foi reconectada às 15h25. Os 20 Reels de 11/12 que falharam (conta desconectada) foram reagendados para hoje 16:00-16:27 e 18:00-18:27. NADA de 12/12 foi agendado: os 21 vídeos já editados em editados_prontos (videos/kikinho_<shortcode>.mp4, template novo) devem ser os PRIMEIROS da próxima rodada, sem baixar de novo."
+  "nota_2026_12_12": "12/12: @kikinhosurtado foi reconectada às 15h25. Os 20 Reels de 11/12 que falharam (conta desconectada) foram reagendados para hoje 16:00-16:27 e 18:00-18:27. NADA de 12/12 foi agendado: os 21 vídeos já editados em editados_prontos (videos/kikinho_<shortcode>.mp4, template novo) devem ser os PRIMEIROS da próxima rodada, sem baixar de novo.",
+  "agendados_2026_12_13": [
+    {
+      "shortcode": "DgRFKS0skWK",
+      "horario": "12:00",
+      "perfil": "florzinhasurtada365"
+    },
+    {
+      "shortcode": "DgiEgp5JgjN",
+      "horario": "12:03",
+      "perfil": "pinoquionatv"
+    },
+    {
+      "shortcode": "DgiNm5vhAkN",
+      "horario": "12:06",
+      "perfil": "sigaogarfield"
+    },
+    {
+      "shortcode": "Df75wY5DvI2",
+      "horario": "12:09",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgQVf7FtPhC",
+      "horario": "12:12",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DfbN2LGiSNM",
+      "horario": "12:15",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "Df-r_tyHLpi",
+      "horario": "12:18",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgOVJvkKR43",
+      "horario": "12:21",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DfoJfIdFOjw",
+      "horario": "12:24",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgfjXoEJTQ5",
+      "horario": "12:27",
+      "perfil": "pinoquionatv"
+    },
+    {
+      "shortcode": "DfajvrAgeg4",
+      "horario": "18:00",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgfoTUwJ5dG",
+      "horario": "18:03",
+      "perfil": "pinoquionatv"
+    },
+    {
+      "shortcode": "DfyPTEUiB3V",
+      "horario": "18:06",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DfbN2PODCIw",
+      "horario": "18:09",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "Dfz32-4iJVp",
+      "horario": "18:12",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "Dfz1imXnATw",
+      "horario": "18:15",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "Df-sShjgjlp",
+      "horario": "18:18",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgT0XtehR7B",
+      "horario": "18:21",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgIglxPFQOy",
+      "horario": "18:24",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgIgleWgfl_",
+      "horario": "18:27",
+      "perfil": "pairulitozueiro"
+    }
+  ],
+  "nota_2026_12_13": "13/12: 20 agendados dos editados_prontos (12:00-12:27 e 18:00-18:27), sem chamar o Apify. Sobram 5 em editados_prontos: DgYExwthtGf, DgsknpXs01P, DgYGzW3PrP3, DgscwiSpCuE, De4rOhAp60X."
 }
