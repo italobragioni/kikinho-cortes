@@ -46,6 +46,32 @@ for arq in sorted(glob.glob(os.path.join(pasta, "*.png"))):
         print("MOVEL", nome); sys.exit(0)
     if os.environ.get("DEBUG_MARCA"): print("#", nome, [(round(h[0], 2), h[1], h[2]) for h in hits], file=sys.stderr)
 
+# marcas bem transparentes (pasta marcas/apagadas/): somem quadro a quadro, mas aparecem na média do vídeo
+def achar_apagadas(espelhado=False):
+    tpls = sorted(glob.glob(os.path.join(pasta, "apagadas", "*.png")))
+    tpls = [a for a in tpls if os.path.basename(a)[:-4] not in [m[0] for m in achadas]]
+    if not tpls: return
+    cap = cv2.VideoCapture(src); n = int(cap.get(cv2.CAP_PROP_FRAME_COUNT)); soma, q = 0, 0
+    for i in np.linspace(5, max(6, n - 10), 60).astype(int):
+        cap.set(cv2.CAP_PROP_POS_FRAMES, int(i)); ok, fr = cap.read()
+        if not ok: continue
+        g = cv2.cvtColor(fr, cv2.COLOR_BGR2GRAY)[Y:Y + H, X:X + W].astype(np.float32)
+        soma = soma + np.clip(g - cv2.GaussianBlur(g, (0, 0), 8), -12, 12); q += 1
+    if not q: return
+    media = np.clip(128 + soma / q * 8, 0, 255).astype(np.uint8)
+    for arq in tpls:
+        t0 = cv2.imread(arq, cv2.IMREAD_GRAYSCALE); melhor = (0,)
+        if espelhado: t0 = t0[:, ::-1]
+        for e in np.arange(0.8, 2.3, 0.04):
+            t = cv2.resize(t0, None, fx=e, fy=e)
+            if t.shape[0] >= H or t.shape[1] >= W: break
+            _, mx, _, loc = cv2.minMaxLoc(cv2.matchTemplate(media, t, cv2.TM_CCOEFF_NORMED))
+            if mx > melhor[0]: melhor = (mx, loc[0], loc[1], t.shape[1], t.shape[0])
+        if os.environ.get("DEBUG_MARCA"): print("# apagada", os.path.basename(arq), melhor, file=sys.stderr)
+        if melhor[0] > 0.6:
+            achadas.append((os.path.basename(arq)[:-4], *melhor[1:], round(melhor[0], 2)))
+achar_apagadas("ESPELHADO" in os.environ)
+
 # duas marcas no mesmo lugar = a mais fraca é engano (ex.: @risadinhatv_ "achado" em cima do @florzinhasurtada365)
 def sobrepoe(a, b):
     return a[1] < b[1] + b[3] and b[1] < a[1] + a[3] and a[2] < b[2] + b[4] and b[2] < a[2] + a[4]

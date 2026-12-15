@@ -43,6 +43,8 @@ Legenda padrão (exata):
    - Marca nova que aparecer com frequência: recorte em PNG (tamanho real, só o texto) para `marcas/`,
      com nome `1_<perfil>.png` (marca do perfil de origem) ou `2_<nome>.png` (marca de repost).
      Marca que não está na pasta fica no vídeo; vídeos assim podem ser usados (são perfis do Italo).
+   - Marca bem transparente (some quadro a quadro): recorte da média do vídeo em `marcas/apagadas/<mesmo nome>.png`;
+     o achar_marca.py procura nela pela média de 60 quadros (pegou o @pairulitozueiro apagado em 15/12).
    - Confira 1 frame editado: só o vídeo dentro do template, @kikinhosurtado visível.
 7. Precisa de 20 aprovados. Commit `videos/` + `fila.json` e `git -c push.negotiate=true push origin main`.
 8. Para cada um: `vidiq_video_upload` com `https://raw.githubusercontent.com/italobragioni/kikinho-cortes/<sha>/videos/<arquivo>`
