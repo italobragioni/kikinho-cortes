@@ -12,7 +12,10 @@
     "DgfpgovMUQa"
   ],
   "pulados_marca_de_terceiro": [],
-  "editados_prontos": [],
+  "editados_prontos": [
+    "Df2bpSxkkXY",
+    "Dgp5ZwHxDTB"
+  ],
   "a_importar": [
     "DgqCHzhsLiV",
     "Dgqk_6PoAEb",
@@ -54,19 +57,6 @@
     "sigaogarfield"
   ],
   "prioridade_mais_vistos": [
-    "Dfkr1jAGd4O",
-    "DfsbodJCi8g",
-    "DgWgu3BsVLe",
-    "DfyPDvcgYT-",
-    "DgqDgrShT_2",
-    "DgsabCbRJfq",
-    "DfX_C8UEWNH",
-    "Dgp5fW0hxMh",
-    "DgDUnr4FAvE",
-    "De2QnYbTWKE",
-    "De4mPZnpvUx",
-    "Df2bpSxkkXY",
-    "Dgp5ZwHxDTB",
     "Dfd2_SODojt",
     "DgJIfGflRGV",
     "Dft7GHgEdsK",
@@ -1914,57 +1904,122 @@
       "shortcode": "Dfktf4jiv5w",
       "horario": "12:27",
       "perfil": "pairulitozueiro"
-    },
-    {
-      "shortcode": "Df9-Ew0AKI_",
-      "horario": "18:00",
-      "perfil": "pairulitozueiro"
-    },
+    }
+  ],
+  "nota_2026_12_15": "15/12: 20 agendados (5 de editados_prontos + 15 novos da prioridade_mais_vistos via Apify urls). Nenhum pulado. Conteúdo repetido: Df77j6WDYMY = Df9-Ew0AKI_ = DfbOftajEb_ (10/12); Df-sgV6D1Fn = Dfz4PBuj7Cc (10/12); Italo avisado.",
+  "cancelados_2026_12_15": [
+    "Df9-Ew0AKI_",
+    "Dfz1RsDDX2o",
+    "Dfz30iWFVzH",
+    "DgYPOfkTfNv",
+    "DgOQRADhAJ6",
+    "Dffbfk_D2ut",
+    "Dfz1pbwCunb",
+    "Dfz3dzugJ3g",
+    "DfbMcaYic4J",
+    "Dfn4Voxitsx"
+  ],
+  "agendados_2026_12_16": [
     {
       "shortcode": "Dfz1RsDDX2o",
-      "horario": "18:03",
+      "horario": "12:00",
       "perfil": "pairulitozueiro"
     },
     {
       "shortcode": "Dfz30iWFVzH",
-      "horario": "18:06",
+      "horario": "12:03",
       "perfil": "pairulitozueiro"
     },
     {
       "shortcode": "DgYPOfkTfNv",
-      "horario": "18:09",
+      "horario": "12:06",
       "perfil": "pairulitozueiro"
     },
     {
       "shortcode": "DgOQRADhAJ6",
-      "horario": "18:12",
+      "horario": "12:09",
       "perfil": "pairulitozueiro"
     },
     {
       "shortcode": "Dffbfk_D2ut",
-      "horario": "18:15",
+      "horario": "12:12",
       "perfil": "pairulitozueiro"
     },
     {
       "shortcode": "Dfz1pbwCunb",
-      "horario": "18:18",
+      "horario": "12:15",
       "perfil": "pairulitozueiro"
     },
     {
       "shortcode": "Dfz3dzugJ3g",
-      "horario": "18:21",
+      "horario": "12:18",
       "perfil": "pairulitozueiro"
     },
     {
       "shortcode": "DfbMcaYic4J",
-      "horario": "18:24",
+      "horario": "12:21",
       "perfil": "pairulitozueiro"
     },
     {
       "shortcode": "Dfn4Voxitsx",
-      "horario": "18:27",
+      "horario": "12:24",
       "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "Dfkr1jAGd4O",
+      "horario": "12:27",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DfsbodJCi8g",
+      "horario": "18:00",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgWgu3BsVLe",
+      "horario": "18:03",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DfyPDvcgYT-",
+      "horario": "18:06",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgqDgrShT_2",
+      "horario": "18:09",
+      "perfil": "sigaogarfield"
+    },
+    {
+      "shortcode": "DgsabCbRJfq",
+      "horario": "18:12",
+      "perfil": "sigaogarfield"
+    },
+    {
+      "shortcode": "DfX_C8UEWNH",
+      "horario": "18:15",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "Dgp5fW0hxMh",
+      "horario": "18:18",
+      "perfil": "sigaogarfield"
+    },
+    {
+      "shortcode": "DgDUnr4FAvE",
+      "horario": "18:21",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "De2QnYbTWKE",
+      "horario": "18:24",
+      "perfil": "risadinhatv_"
+    },
+    {
+      "shortcode": "De4mPZnpvUx",
+      "horario": "18:27",
+      "perfil": "risadinhatv_"
     }
   ],
-  "nota_2026_12_15": "15/12: 20 agendados (5 de editados_prontos + 15 novos da prioridade_mais_vistos via Apify urls). Nenhum pulado. Conteúdo repetido: Df77j6WDYMY = Df9-Ew0AKI_ = DfbOftajEb_ (10/12); Df-sgV6D1Fn = Dfz4PBuj7Cc (10/12); Italo avisado."
+  "nota_2026_12_16": "16/12: 20 agendados (9 do bloco das 18h de 15/12, cancelado às 14:40 antes de sair, + 11 novos da prioridade_mais_vistos via Apify urls). Df9-Ew0AKI_ (também cancelado em 15/12) não foi reagendado: igual ao Df77j6WDYMY, publicado em 15/12 às 12:18. Sobram 2 em editados_prontos: Df2bpSxkkXY, Dgp5ZwHxDTB. Apify com 26 urls precisa de timeout maior que 100 s."
 }
