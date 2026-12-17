@@ -14,7 +14,26 @@
   "pulados_marca_de_terceiro": [],
   "editados_prontos": [
     "Df2bpSxkkXY",
-    "Dgp5ZwHxDTB"
+    "Dgp5ZwHxDTB",
+    "Dfd2_SODojt",
+    "DgJIfGflRGV",
+    "Dft7GHgEdsK",
+    "Df75DUoiQTL",
+    "DgT0Uyogb_T",
+    "DfbNzhqDLu7",
+    "DfbMkvnGByh",
+    "DgOR4jOKtCu",
+    "DfX_Sc_maU8",
+    "DgQQxlaPF4b",
+    "Dfz1t5LnMYu",
+    "DgJJsLVDqAw",
+    "DgT0EhTMmmA",
+    "DfZDfgYlFhV",
+    "DgaDFLeoaHE",
+    "Dgk5thMp-u3",
+    "Df-8AD9CITq",
+    "Dfn4jjpDfBc",
+    "Dgky9p-BT4k"
   ],
   "a_importar": [
     "DgqCHzhsLiV",
@@ -57,27 +76,6 @@
     "sigaogarfield"
   ],
   "prioridade_mais_vistos": [
-    "Dfd2_SODojt",
-    "DgJIfGflRGV",
-    "Dft7GHgEdsK",
-    "Df75DUoiQTL",
-    "DgT0Uyogb_T",
-    "DfbNzhqDLu7",
-    "DgDUyFHGXKS",
-    "DfbMkvnGByh",
-    "DgOR4jOKtCu",
-    "DfX_Sc_maU8",
-    "DgQQxlaPF4b",
-    "Dfz1t5LnMYu",
-    "DgJJsLVDqAw",
-    "DgT0EhTMmmA",
-    "DfZDfgYlFhV",
-    "DgaDFLeoaHE",
-    "Dgk5thMp-u3",
-    "Df-8AD9CITq",
-    "Dfn4jjpDfBc",
-    "DgDXaoujuFn",
-    "Dgky9p-BT4k",
     "DgsfG77x2p-",
     "DgQ22-fPlUb",
     "Df-8H8goNVA",
@@ -2021,5 +2019,9 @@
       "perfil": "risadinhatv_"
     }
   ],
-  "nota_2026_12_16": "16/12: 20 agendados (9 do bloco das 18h de 15/12, cancelado às 14:40 antes de sair, + 11 novos da prioridade_mais_vistos via Apify urls). Df9-Ew0AKI_ (também cancelado em 15/12) não foi reagendado: igual ao Df77j6WDYMY, publicado em 15/12 às 12:18. Sobram 2 em editados_prontos: Df2bpSxkkXY, Dgp5ZwHxDTB. Apify com 26 urls precisa de timeout maior que 100 s."
+  "nota_2026_12_16": "16/12: 20 agendados (9 do bloco das 18h de 15/12, cancelado às 14:40 antes de sair, + 11 novos da prioridade_mais_vistos via Apify urls). Df9-Ew0AKI_ (também cancelado em 15/12) não foi reagendado: igual ao Df77j6WDYMY, publicado em 15/12 às 12:18. Sobram 2 em editados_prontos: Df2bpSxkkXY, Dgp5ZwHxDTB. Apify com 26 urls precisa de timeout maior que 100 s.",
+  "pulados_repetidos": [
+    "DgDUyFHGXKS",
+    "DgDXaoujuFn"
+  ]
 }
