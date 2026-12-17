@@ -13,26 +13,6 @@
   ],
   "pulados_marca_de_terceiro": [],
   "editados_prontos": [
-    "Df2bpSxkkXY",
-    "Dgp5ZwHxDTB",
-    "Dfd2_SODojt",
-    "DgJIfGflRGV",
-    "Dft7GHgEdsK",
-    "Df75DUoiQTL",
-    "DgT0Uyogb_T",
-    "DfbNzhqDLu7",
-    "DfbMkvnGByh",
-    "DgOR4jOKtCu",
-    "DfX_Sc_maU8",
-    "DgQQxlaPF4b",
-    "Dfz1t5LnMYu",
-    "DgJJsLVDqAw",
-    "DgT0EhTMmmA",
-    "DfZDfgYlFhV",
-    "DgaDFLeoaHE",
-    "Dgk5thMp-u3",
-    "Df-8AD9CITq",
-    "Dfn4jjpDfBc",
     "Dgky9p-BT4k"
   ],
   "a_importar": [
@@ -2023,5 +2003,108 @@
   "pulados_repetidos": [
     "DgDUyFHGXKS",
     "DgDXaoujuFn"
-  ]
+  ],
+  "agendados_2026_12_17": [
+    {
+      "shortcode": "Df2bpSxkkXY",
+      "horario": "12:00",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "Dgp5ZwHxDTB",
+      "horario": "12:03",
+      "perfil": "sigaogarfield"
+    },
+    {
+      "shortcode": "Dfd2_SODojt",
+      "horario": "12:06",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgJIfGflRGV",
+      "horario": "12:09",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "Dft7GHgEdsK",
+      "horario": "12:12",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "Df75DUoiQTL",
+      "horario": "12:15",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgT0Uyogb_T",
+      "horario": "12:18",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DfbNzhqDLu7",
+      "horario": "12:21",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DfbMkvnGByh",
+      "horario": "12:24",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgOR4jOKtCu",
+      "horario": "12:27",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DfX_Sc_maU8",
+      "horario": "18:00",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgQQxlaPF4b",
+      "horario": "18:03",
+      "perfil": "batmanbeudinn"
+    },
+    {
+      "shortcode": "Dfz1t5LnMYu",
+      "horario": "18:06",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgJJsLVDqAw",
+      "horario": "18:09",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgT0EhTMmmA",
+      "horario": "18:12",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DfZDfgYlFhV",
+      "horario": "18:15",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgaDFLeoaHE",
+      "horario": "18:18",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "Dgk5thMp-u3",
+      "horario": "18:21",
+      "perfil": "pinoquionatv"
+    },
+    {
+      "shortcode": "Df-8AD9CITq",
+      "horario": "18:24",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "Dfn4jjpDfBc",
+      "horario": "18:27",
+      "perfil": "pairulitozueiro"
+    }
+  ],
+  "nota_2026_12_17": "17/12: 20 agendados (2 de editados_prontos + 18 novos da prioridade_mais_vistos). Pulados por serem repetidos de vídeos já postados: DgDUyFHGXKS (= Df75wDnAsVp 11/12 = DgdudHVh9lK 14/12) e DgDXaoujuFn (= Dfz30iWFVzH 16/12). Sobra 1 em editados_prontos: Dgky9p-BT4k. O vidiq_video_upload aceitou direto o link instagram.com/reel/<shortcode>/ (21 no mesmo dia, sem travar), dá para tentar antes do Apify. Edição de ~20 vídeos leva ~20 min com 2 CPUs: rodar em segundo plano."
 }
