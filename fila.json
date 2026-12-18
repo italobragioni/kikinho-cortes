@@ -13,26 +13,6 @@
   ],
   "pulados_marca_de_terceiro": [],
   "editados_prontos": [
-    "Dgky9p-BT4k",
-    "DgsfG77x2p-",
-    "DgQ22-fPlUb",
-    "DgOQPrSsJO-",
-    "DgQVri9S61Z",
-    "Dfh106ZiqUE",
-    "De2QpJAzvnA",
-    "DfyWCWaChqG",
-    "DgJUx4qTxoF",
-    "DgQQ8PGPWY-",
-    "Dgp-xJ-B3De",
-    "DfhozOpiCtd",
-    "Dfktc4pDUuh",
-    "Df75oJJGJLf",
-    "Df9-JU-nGCg",
-    "DgDXfztk0-f",
-    "DgqDvx4BHLq",
-    "DgYDcFah0Mk",
-    "DfoJc8dCnzA",
-    "DfYrg4vAhZX",
     "DgOVCfyKOAB",
     "DgOVA5xh3rf",
     "DgOQSZXz1OG"
@@ -2106,5 +2086,108 @@
       "perfil": "pairulitozueiro"
     }
   ],
-  "nota_2026_12_17": "17/12: 20 agendados (2 de editados_prontos + 18 novos da prioridade_mais_vistos). Pulados por serem repetidos de vídeos já postados: DgDUyFHGXKS (= Df75wDnAsVp 11/12 = DgdudHVh9lK 14/12) e DgDXaoujuFn (= Dfz30iWFVzH 16/12). Sobra 1 em editados_prontos: Dgky9p-BT4k. O vidiq_video_upload aceitou direto o link instagram.com/reel/<shortcode>/ (21 no mesmo dia, sem travar), dá para tentar antes do Apify. Edição de ~20 vídeos leva ~20 min com 2 CPUs: rodar em segundo plano."
+  "nota_2026_12_17": "17/12: 20 agendados (2 de editados_prontos + 18 novos da prioridade_mais_vistos). Pulados por serem repetidos de vídeos já postados: DgDUyFHGXKS (= Df75wDnAsVp 11/12 = DgdudHVh9lK 14/12) e DgDXaoujuFn (= Dfz30iWFVzH 16/12). Sobra 1 em editados_prontos: Dgky9p-BT4k. O vidiq_video_upload aceitou direto o link instagram.com/reel/<shortcode>/ (21 no mesmo dia, sem travar), dá para tentar antes do Apify. Edição de ~20 vídeos leva ~20 min com 2 CPUs: rodar em segundo plano.",
+  "agendados_2026_12_18": [
+    {
+      "shortcode": "Dgky9p-BT4k",
+      "horario": "12:00",
+      "perfil": "pinoquionatv"
+    },
+    {
+      "shortcode": "DgsfG77x2p-",
+      "horario": "12:03",
+      "perfil": "sigaogarfield"
+    },
+    {
+      "shortcode": "DgQ22-fPlUb",
+      "horario": "12:06",
+      "perfil": "batmanbeudinn"
+    },
+    {
+      "shortcode": "DgOQPrSsJO-",
+      "horario": "12:09",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgQVri9S61Z",
+      "horario": "12:12",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "Dfh106ZiqUE",
+      "horario": "12:15",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "De2QpJAzvnA",
+      "horario": "12:18",
+      "perfil": "risadinhatv_"
+    },
+    {
+      "shortcode": "DfyWCWaChqG",
+      "horario": "12:21",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgJUx4qTxoF",
+      "horario": "12:24",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgQQ8PGPWY-",
+      "horario": "12:27",
+      "perfil": "batmanbeudinn"
+    },
+    {
+      "shortcode": "Dgp-xJ-B3De",
+      "horario": "18:00",
+      "perfil": "sigaogarfield"
+    },
+    {
+      "shortcode": "DfhozOpiCtd",
+      "horario": "18:03",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "Dfktc4pDUuh",
+      "horario": "18:06",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "Df75oJJGJLf",
+      "horario": "18:09",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "Df9-JU-nGCg",
+      "horario": "18:12",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgDXfztk0-f",
+      "horario": "18:15",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgqDvx4BHLq",
+      "horario": "18:18",
+      "perfil": "sigaogarfield"
+    },
+    {
+      "shortcode": "DgYDcFah0Mk",
+      "horario": "18:21",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DfoJc8dCnzA",
+      "horario": "18:24",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DfYrg4vAhZX",
+      "horario": "18:27",
+      "perfil": "pairulitozueiro"
+    }
+  ],
+  "nota_2026_12_18": "18/12: 20 agendados (1 de editados_prontos + 19 novos da prioridade_mais_vistos), sem Apify (vidiq_video_upload direto com o link do reel). Pulados 10 repetidos de vídeos já postados: Df-8H8goNVA (= Df75DUoiQTL), Df-sUmNCawY (= Dfz1imXnATw), Df744COCfFH (= Df-8ApTjCJh), De4h1lJTkde (= DgsabCbRJfq), Df2StZXEc8b (= Dfz3vX0D1fH), DgTyfAYhzhv (= DgQ4NyOzZNQ), Df-74DFjapt (= Dfz30iWFVzH), DgQVcm0stsv (= DgT0EhTMmmA), DgT0Wo4R-QO (= Dfz1pbwCunb), Df-7t4fAJjL (= Df75wDnAsVp). Sobram 3 em editados_prontos: DgOVCfyKOAB, DgOVA5xh3rf, DgOQSZXz1OG. Perto de 1 em cada 3 da fila é repetido: baixar ~32 por dia."
 }
