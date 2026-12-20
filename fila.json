@@ -13,26 +13,6 @@
   ],
   "pulados_marca_de_terceiro": [],
   "editados_prontos": [
-    "DgJKBMQHMED",
-    "DgOU4ZfpaVe",
-    "Df-8HSBExYv",
-    "DgOR6H4pAQT",
-    "DfZYgybDuzQ",
-    "Dgp5cAqBQYn",
-    "DfoJYzgFJmv",
-    "Dgp-u-WhZSF",
-    "DgINaoHjW_A",
-    "Dft7BKVGtjv",
-    "DfZfZ-fgoQJ",
-    "DgQ4RYspZ7V",
-    "DfbNsKfkn_e",
-    "DgYGphmP5Ts",
-    "Dfn552jFNRj",
-    "DffbSLglStH",
-    "DgsmvQvRwiy",
-    "Dgsmpe7REKI",
-    "DgVSEWtvfZa",
-    "DgssjD6RrHo",
     "DgktdzKJXkA",
     "DgkzFZvpaBs",
     "Dgp0iFHBPkw",
@@ -2272,5 +2252,108 @@
       "perfil": "sigaogarfield"
     }
   ],
-  "nota_2026_12_19": "19/12: 20 agendados (3 de editados_prontos + 17 novos da prioridade_mais_vistos), sem Apify (vidiq_video_upload direto com o link do reel). Pulados 4 repetidos de vídeos já postados: DfvdU3UmciM (= DgOU1cCOZFA), DgDUxx_ge4H (= DgdudHVh9lK), DgQ2w3kB4em (= DgQ4NyOzZNQ), DgJIeeKErDM (= DgIg6cqjPSY). Sobram 7 em editados_prontos: DgJKBMQHMED, DgOU4ZfpaVe, Df-8HSBExYv, DgOR6H4pAQT, DfZYgybDuzQ, Dgp5cAqBQYn, DfoJYzgFJmv. DgJKBMQHMED tem um trecho em comum com Dfz4PBuj7Cc (10/12), mas não é o mesmo vídeo."
+  "nota_2026_12_19": "19/12: 20 agendados (3 de editados_prontos + 17 novos da prioridade_mais_vistos), sem Apify (vidiq_video_upload direto com o link do reel). Pulados 4 repetidos de vídeos já postados: DfvdU3UmciM (= DgOU1cCOZFA), DgDUxx_ge4H (= DgdudHVh9lK), DgQ2w3kB4em (= DgQ4NyOzZNQ), DgJIeeKErDM (= DgIg6cqjPSY). Sobram 7 em editados_prontos: DgJKBMQHMED, DgOU4ZfpaVe, Df-8HSBExYv, DgOR6H4pAQT, DfZYgybDuzQ, Dgp5cAqBQYn, DfoJYzgFJmv. DgJKBMQHMED tem um trecho em comum com Dfz4PBuj7Cc (10/12), mas não é o mesmo vídeo.",
+  "agendados_2026_12_20": [
+    {
+      "shortcode": "DgJKBMQHMED",
+      "horario": "12:00",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgOU4ZfpaVe",
+      "horario": "12:03",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "Df-8HSBExYv",
+      "horario": "12:06",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgOR6H4pAQT",
+      "horario": "12:09",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DfZYgybDuzQ",
+      "horario": "12:12",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "Dgp5cAqBQYn",
+      "horario": "12:15",
+      "perfil": "sigaogarfield"
+    },
+    {
+      "shortcode": "DfoJYzgFJmv",
+      "horario": "12:18",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "Dgp-u-WhZSF",
+      "horario": "12:21",
+      "perfil": "sigaogarfield"
+    },
+    {
+      "shortcode": "DgINaoHjW_A",
+      "horario": "12:24",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "Dft7BKVGtjv",
+      "horario": "12:27",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DfZfZ-fgoQJ",
+      "horario": "18:00",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgQ4RYspZ7V",
+      "horario": "18:03",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DfbNsKfkn_e",
+      "horario": "18:06",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgYGphmP5Ts",
+      "horario": "18:09",
+      "perfil": "batmanbeudinn"
+    },
+    {
+      "shortcode": "Dfn552jFNRj",
+      "horario": "18:12",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DffbSLglStH",
+      "horario": "18:15",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgsmvQvRwiy",
+      "horario": "18:18",
+      "perfil": "sigaogarfield"
+    },
+    {
+      "shortcode": "Dgsmpe7REKI",
+      "horario": "18:21",
+      "perfil": "sigaogarfield"
+    },
+    {
+      "shortcode": "DgVSEWtvfZa",
+      "horario": "18:24",
+      "perfil": "batmanbeudinn"
+    },
+    {
+      "shortcode": "DgssjD6RrHo",
+      "horario": "18:27",
+      "perfil": "sigaogarfield"
+    }
+  ],
+  "nota_2026_12_20": "20/12: 20 agendados (7 de editados_prontos + 13 novos da prioridade_mais_vistos), sem Apify (vidiq_video_upload direto com o link do reel). Pulados 3 repetidos de vídeos já postados: Df8ALEMiQTO (= DfbOftajEb_), DfyY7CaDxUv (= DfyWCCHD98c), Dgdt8EWADLn (= Df75oJJGJLf). Sobram 6 em editados_prontos: DgktdzKJXkA, DgkzFZvpaBs, Dgp0iFHBPkw, DfkrZ8nnDOf, DgQVnOQp3V2, DfYrbUtoCCd."
 }
