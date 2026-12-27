@@ -12,7 +12,10 @@
     "DgfpgovMUQa"
   ],
   "pulados_marca_de_terceiro": [],
-  "editados_prontos": [],
+  "editados_prontos": [
+    "DgTDku0PiXE",
+    "DgaC1QYhu96"
+  ],
   "a_importar": [
     "DgqCHzhsLiV",
     "Dgqk_6PoAEb",
@@ -55,37 +58,6 @@
   ],
   "prioridade_mais_vistos": [
     "DgQ22-VPPPp",
-    "DgOQQ8_BXuI",
-    "Dfz39fGk8jg",
-    "DgYGl-qvfVz",
-    "DgQVP2kT-Uj",
-    "DgduR15tya5",
-    "DfyKCZiim6g",
-    "DgVSCKOPYsQ",
-    "DgYFXf4hBKI",
-    "DgVSD1kPWxR",
-    "DgQ3HwVvzik",
-    "DgaCnKNAXRo",
-    "Dgse_pxRqgo",
-    "Df2SmSnCqLn",
-    "DgWhGi4zrQQ",
-    "Df4SK2gHD61",
-    "DgJILHSDTJE",
-    "Dgu99UbM9Yr",
-    "Dgdtu9PuQp1",
-    "DgOVEvjqU-6",
-    "DgXqU-vvTh-",
-    "DgYPN-TuFAt",
-    "Dgp-rgXBFJq",
-    "DgsaZqHRAhS",
-    "Dgdt0zbBkgT",
-    "Df75A0FgQ4P",
-    "Df5QOUckgCG",
-    "DgRLB7PBjBU",
-    "De4h4lGTfXk",
-    "DgDXCyIGYdl",
-    "DgTDku0PiXE",
-    "DgaC1QYhu96",
     "Df-3GBCDMLd",
     "DgsadZdBQdh",
     "DgOVD-tFDrw",
@@ -1821,7 +1793,16 @@
     "DgWhHWDBpp0",
     "DgduUB7tY1h",
     "DgJOMZFnOFY",
-    "DgTyv_yzh7x"
+    "DgTyv_yzh7x",
+    "Df4SK2gHD61",
+    "DfyKCZiim6g",
+    "DgYFXf4hBKI",
+    "Df75A0FgQ4P",
+    "DgJILHSDTJE",
+    "DgOVEvjqU-6",
+    "DgQVP2kT-Uj",
+    "DgaCnKNAXRo",
+    "DgRLB7PBjBU"
   ],
   "agendados_2026_12_17": [
     {
@@ -2852,5 +2833,108 @@
       "perfil": "pairulitozueiro"
     }
   ],
-  "nota_2026_12_26": "26/12: 20 agendados da prioridade_mais_vistos (12:00-12:27 e 18:00-18:27), sem Apify (vidiq_video_upload direto com o link do reel). Pulados 13 repetidos (audio): Df-3FHCme_H (= Df9-OCViYOF), Df2b_OHCsfs (= DgJIgOMHG3J), Df9-E0WlDMM (= Dfz1imXnATw), DfktpvGiX8L (= Df75qpFE_fP), Dfz3yn1AjnA (= Dfz_KhwFVLl), DgDXbDxjU_6 (= DfbNzhqDLu7), DgIg7QuihJ4 (= Df-8HSBExYv), DgQVdPmOr7u (= DfoJc8dCnzA), DgT0a1HCezD (= DgT0UYqhSDw), DgWhHWDBpp0 (= DgTyuswiAiT), DgduUB7tY1h (= Dfz30iWFVzH), DgJOMZFnOFY (= Desfobcpzol), DgTyv_yzh7x (= Df-8AD9CITq). DgQ22-VPPPp: vidIQ não importou (3 tentativas), continua na fila. Dfz39fGk8jg e DgOQQ8_BXuI já conferidos (não repetidos), não editados."
+  "nota_2026_12_26": "26/12: 20 agendados da prioridade_mais_vistos (12:00-12:27 e 18:00-18:27), sem Apify (vidiq_video_upload direto com o link do reel). Pulados 13 repetidos (audio): Df-3FHCme_H (= Df9-OCViYOF), Df2b_OHCsfs (= DgJIgOMHG3J), Df9-E0WlDMM (= Dfz1imXnATw), DfktpvGiX8L (= Df75qpFE_fP), Dfz3yn1AjnA (= Dfz_KhwFVLl), DgDXbDxjU_6 (= DfbNzhqDLu7), DgIg7QuihJ4 (= Df-8HSBExYv), DgQVdPmOr7u (= DfoJc8dCnzA), DgT0a1HCezD (= DgT0UYqhSDw), DgWhHWDBpp0 (= DgTyuswiAiT), DgduUB7tY1h (= Dfz30iWFVzH), DgJOMZFnOFY (= Desfobcpzol), DgTyv_yzh7x (= Df-8AD9CITq). DgQ22-VPPPp: vidIQ não importou (3 tentativas), continua na fila. Dfz39fGk8jg e DgOQQ8_BXuI já conferidos (não repetidos), não editados.",
+  "agendados_2026_12_27": [
+    {
+      "shortcode": "DgOQQ8_BXuI",
+      "horario": "12:00",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "Dfz39fGk8jg",
+      "horario": "12:03",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgYGl-qvfVz",
+      "horario": "12:06",
+      "perfil": "batmanbeudinn"
+    },
+    {
+      "shortcode": "DgVSCKOPYsQ",
+      "horario": "12:09",
+      "perfil": "batmanbeudinn"
+    },
+    {
+      "shortcode": "DgVSD1kPWxR",
+      "horario": "12:12",
+      "perfil": "batmanbeudinn"
+    },
+    {
+      "shortcode": "DgduR15tya5",
+      "horario": "12:15",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgQ3HwVvzik",
+      "horario": "12:18",
+      "perfil": "batmanbeudinn"
+    },
+    {
+      "shortcode": "Dgse_pxRqgo",
+      "horario": "12:21",
+      "perfil": "sigaogarfield"
+    },
+    {
+      "shortcode": "Df2SmSnCqLn",
+      "horario": "12:24",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgWhGi4zrQQ",
+      "horario": "12:27",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "Dgu99UbM9Yr",
+      "horario": "18:00",
+      "perfil": "florzinhasurtada365"
+    },
+    {
+      "shortcode": "Dgdtu9PuQp1",
+      "horario": "18:03",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "DgXqU-vvTh-",
+      "horario": "18:06",
+      "perfil": "batmanbeudinn"
+    },
+    {
+      "shortcode": "DgYPN-TuFAt",
+      "horario": "18:09",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "Dgp-rgXBFJq",
+      "horario": "18:12",
+      "perfil": "sigaogarfield"
+    },
+    {
+      "shortcode": "DgsaZqHRAhS",
+      "horario": "18:15",
+      "perfil": "sigaogarfield"
+    },
+    {
+      "shortcode": "Dgdt0zbBkgT",
+      "horario": "18:18",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "Df5QOUckgCG",
+      "horario": "18:21",
+      "perfil": "pairulitozueiro"
+    },
+    {
+      "shortcode": "De4h4lGTfXk",
+      "horario": "18:24",
+      "perfil": "risadinhatv_"
+    },
+    {
+      "shortcode": "DgDXCyIGYdl",
+      "horario": "18:27",
+      "perfil": "pairulitozueiro"
+    }
+  ],
+  "nota_2026_12_27": "27/12: 20 agendados da prioridade_mais_vistos (12:00-12:27 e 18:00-18:27), sem Apify para os agendados (vidiq_video_upload direto com o link do reel). Pulados 9 repetidos (audio+duracao): Df4SK2gHD61 (= Df-sgV6D1Fn), DfyKCZiim6g (= Df-8AD9CITq), DgYFXf4hBKI (= Df-8AD9CITq), Df75A0FgQ4P (= Df-8AD9CITq), DgJILHSDTJE (= Dfz3dzugJ3g), DgOVEvjqU-6 (= DgIg62-D7n9), DgQVP2kT-Uj (= DgQVf7FtPhC), DgaCnKNAXRo (= DfVp2b9FC1D), DgRLB7PBjBU (= DgIg0ZqDJKj). DgQ22-VPPPp: Apify (modo urls) devolveu MEDIA_TEMPORARILY_UNAVAILABLE, continua na fila. Sobram 2 em editados_prontos: DgTDku0PiXE, DgaC1QYhu96."
 }
