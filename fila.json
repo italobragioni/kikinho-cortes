@@ -12,9 +12,7 @@
     "DgfpgovMUQa"
   ],
   "pulados_marca_de_terceiro": [],
-  "editados_prontos": [
-    "DgYPJuZBxX5"
-  ],
+  "editados_prontos": [],
   "a_importar": [
     "DgqCHzhsLiV",
     "Dgqk_6PoAEb",
@@ -57,16 +55,7 @@
   ],
   "prioridade_mais_vistos": [
     "DgQ22-VPPPp",
-    "DgYItxnh4QT",
-    "Df9-JuoGTj5",
-    "DgYPH7qoQoY",
-    "DgTyuD3h2CA",
-    "DgJIe6onMLa",
-    "Df9-FYlEhZH",
     "Dgab5pPzjPJ",
-    "Df9-KcZFbP7",
-    "DgYIpVxKXDL",
-    "DgDUzOZioIa",
     "Dgu95HEM95k",
     "DgscoXRpkGM",
     "DgXcc3Fyg65",
@@ -1747,7 +1736,12 @@
     "DgaCyaYSGIP",
     "Dgab9bcB-VN",
     "Df-sYzuFeZp",
-    "DgQ4SesAkhS"
+    "DgQ4SesAkhS",
+    "Df9-JuoGTj5",
+    "DgTyuD3h2CA",
+    "DgJIe6onMLa",
+    "Df9-FYlEhZH",
+    "DgDUzOZioIa"
   ],
   "agendados_2026_12_17": [
     {
@@ -3186,5 +3180,38 @@
       "postId": "94f39ba4-6686-4308-9abf-4371f2372ad9"
     }
   ],
-  "nota_2027_01_01": "01/01: 5 agendados (11:00-15:00, de hora em hora): 1 de editados_prontos + 4 da prioridade_mais_vistos, sem Apify (vidiq_video_upload direto com o link do reel). Nenhum pulado (audio comparado com videos/, nenhum repetido). DgQ22-VPPPp nao tentado (falha recorrente), continua na fila. DgYPJuZBxX5 editado e conferido (nao repetido), fica em editados_prontos para 02/01. DgYItxnh4QT e Df9-JuoGTj5 baixados e conferidos (nao repetidos), nao editados; continuam na fila."
+  "nota_2027_01_01": "01/01: 5 agendados (11:00-15:00, de hora em hora): 1 de editados_prontos + 4 da prioridade_mais_vistos, sem Apify (vidiq_video_upload direto com o link do reel). Nenhum pulado (audio comparado com videos/, nenhum repetido). DgQ22-VPPPp nao tentado (falha recorrente), continua na fila. DgYPJuZBxX5 editado e conferido (nao repetido), fica em editados_prontos para 02/01. DgYItxnh4QT e Df9-JuoGTj5 baixados e conferidos (nao repetidos), nao editados; continuam na fila.",
+  "agendados_2027_01_02": [
+    {
+      "shortcode": "DgYPJuZBxX5",
+      "horario": "11:00",
+      "perfil": "pairulitozueiro",
+      "postId": "839aa51b-bb94-4090-8ba5-9f4fa8a98720"
+    },
+    {
+      "shortcode": "DgYItxnh4QT",
+      "horario": "12:00",
+      "perfil": "pairulitozueiro",
+      "postId": "22c42b8a-5aa7-4835-b1fe-1732a52bffdb"
+    },
+    {
+      "shortcode": "DgYPH7qoQoY",
+      "horario": "13:00",
+      "perfil": "pairulitozueiro",
+      "postId": "225893f6-2f70-43df-abce-e3984952ea50"
+    },
+    {
+      "shortcode": "Df9-KcZFbP7",
+      "horario": "14:00",
+      "perfil": "pairulitozueiro",
+      "postId": "3b9e9d2d-4c63-4ce5-ae27-a4c884f18a1f"
+    },
+    {
+      "shortcode": "DgYIpVxKXDL",
+      "horario": "15:00",
+      "perfil": "pairulitozueiro",
+      "postId": "9dadf4be-b082-48f2-bbd2-d4431c40c6e3"
+    }
+  ],
+  "nota_2027_01_02": "02/01: 5 agendados (11:00-15:00): 1 de editados_prontos (DgYPJuZBxX5) + 4 da prioridade_mais_vistos, sem Apify (vidiq_video_upload direto). 5 pulados por repetidos (audio e frame iguais a videos ja postados): Df9-JuoGTj5 (=Df2bpSxkkXY), DgTyuD3h2CA (=Dfz30iWFVzH), DgJIe6onMLa (=DgduR15tya5), Df9-FYlEhZH (=Df-29EGDyEX), DgDUzOZioIa (=DgDXfztk0-f). Dgab5pPzjPJ editado mas sobrou um @pairulitozueiro apagado no meio do video (marca transparente nao achada); nao usado, continua no topo da prioridade. DgQ22-VPPPp nao tentado (falha recorrente)."
 }
